@@ -1,0 +1,18 @@
+{
+  "status": "completed",
+  "step": 8,
+  "tokens": 1024,
+  "train_seconds": 0.10215349995996803,
+  "checkpoint_seconds": 0.08812459991895594,
+  "wall_seconds": 3.4070165999874007,
+  "endpoint_scores": {
+    "loss": 3.695494532585144,
+    "perplexity": 40.26548025711399,
+    "bits_per_character": 5.331471635792865
+  },
+  "best_val_loss": 3.695494532585144,
+  "tokens_per_second": 10024.130356779608,
+  "peak_memory_bytes": null,
+  "budget": "tokens",
+  "output": "C:\\Users\\22501\\Desktop\\coding\\dda5001 machine learning\\project\\part1\\p1\\checks\\cpu"
+}

@@ -1,0 +1,10 @@
+{
+  "criterion": "lowest validation CE at each trained model best checkpoint",
+  "validation_ce": {
+    "A": 0.3183046646118164,
+    "B": 0.3366292190551758,
+    "C": 0.18676454544067383
+  },
+  "selected_model": "C",
+  "test_metrics_used": false
+}

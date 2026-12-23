@@ -1,0 +1,6 @@
+figure,exists_original,exists_pinned,dimensions_pinned,same_dimensions,mean_abs_pixel_difference,fraction_pixels_differing
+digits_loss.png,True,True,1170x684,True,4.080750487329435,0.0599965012245714
+digits_accuracy.png,True,True,1170x684,True,3.1473413471951486,0.04250637276953066
+dry_bean_loss.png,True,True,1170x684,True,2.8250824711351026,0.04297370920177938
+dry_bean_accuracy.png,True,True,1170x684,True,2.211920411189417,0.03512645574049083
+comparison.png,True,True,2340x1440,True,2.8130063904716684,0.04474804131054131

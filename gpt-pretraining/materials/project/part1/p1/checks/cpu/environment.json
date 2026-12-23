@@ -1,0 +1,34 @@
+{
+  "python": "3.12.15",
+  "torch": "2.14.1+cpu",
+  "kernel_taint_at_start": null,
+  "checkpoint_io": "fsync-clean-cache-hint-atomic-replace-directory-fsync-v2",
+  "initialization": "random_from_scratch",
+  "model_preset": "",
+  "model_parameters": 104832,
+  "model_parameters_without_positions": 102784,
+  "cuda_runtime": null,
+  "device": "cpu",
+  "dtype": "float32",
+  "gpu": null,
+  "cuda_visible_devices": null,
+  "muon_implementation": null,
+  "source_sha256": {
+    "checkpoint_io.py": "0dc9560b4891e589bf3bd6fab171230bc22d8d7bbd7811d50b0793d9b2c1f5c7",
+    "check_solution.py": "7cbed764fda5370f4bb583ed00378d002bbd8e7504e755d8d8702dbc0989da7e",
+    "configurator.py": "6421d8885d3e7fa06fa297dc4fe53ee47afbcf2260fdc0e5fa4a39fac5017138",
+    "evaluate.py": "b19470dacef5fb0819e3994b9ef1b70390d242aca2872954276b9b8c194768e5",
+    "exercise_helpers.py": "a0e177d95a3842308cb8cdc7173ae7a5f66352723f6655ed1a6395a6e23691c6",
+    "export_results.py": "4010c36b198d7b367d845aa0c314149a71a63bfdc446b35b537a959a7c711105",
+    "model.py": "892d045fd76637025f6ced523360d613b5ba4e38d39da0fec5937f379e468558",
+    "plot.py": "6940a78ffd7dada677faf9f44a3664395d419053636c5d8128eba607fa15b597",
+    "run_experiments.py": "d8e6a3d450dc2d900e17e3c4fb7253cb1c33d84b4fa3734e67da52bda29cec57",
+    "run_records.py": "1ee27114e659f72b78b10b11e9eef24ebe11b435248b7e4be50de13aa1f27656",
+    "sample.py": "a595ffc18e4513f32652c686e65d05e018f41e3d892ead4a9e432ea1bed9f343",
+    "train.py": "601e1aa337b1a266da854e24c31f14761daa05c73343d2301d3626afb991baea"
+  },
+  "dataset_sha256": {
+    "train.bin": "6ec305602a99ac2802745a134e1f5e33e2231b4855525b00b9aebb730ac2626f",
+    "val.bin": "d37d30cc0c8327c270d493299c3dca54135f6d5f1c9ef60cda78076e311204b1"
+  }
+}

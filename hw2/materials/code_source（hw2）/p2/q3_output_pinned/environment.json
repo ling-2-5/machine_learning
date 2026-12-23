@@ -1,0 +1,10 @@
+{
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "python_short": "3.13.5",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "scikit_learn": "1.7.2",
+  "matplotlib": "3.10.6",
+  "threadpoolctl": "3.7.0"
+}

@@ -1,0 +1,31 @@
+========================================================================
+1. Noiseless Legendre polynomial recovery
+========================================================================
+truth coefficients [L_0, L_1, L_2]: [ 0.3 -0.7  0.2]
+
+K=2
+  expected: [ 0.3 -0.7  0.2]
+  computed: [ 0.3 -0.7  0.2]
+  max absolute difference: 1.221e-15
+  recovery passed: True
+
+K=4
+  expected: [ 0.3 -0.7  0.2  0.   0. ]
+  computed: [ 3.00000000e-01 -7.00000000e-01  2.00000000e-01  1.56748232e-16
+  1.30832568e-16]
+  max absolute difference: 1.567e-16
+  recovery passed: True
+
+========================================================================
+2. Analytic population error versus numerical integration
+========================================================================
+model coefficients:  [ 0.2 -0.4  0.1]
+target coefficients: [ 0.3  -0.7   0.2   0.05]
+analytic population error: 0.042357142857143
+numerical Gauss-Legendre: 0.042357142857142
+absolute difference:      3.539e-16
+agreement passed: True
+
+========================================================================
+Overall verification: PASS
+========================================================================

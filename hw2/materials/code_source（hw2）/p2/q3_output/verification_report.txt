@@ -1,0 +1,68 @@
+HW2 Problem 2(b), Question 3: verification report
+==========================================================
+
+Checks run: 60
+Checks passed: 60
+Checks failed: 0
+Maximum |summary.csv - history at update 1000|: 0.000e+00
+
+[PASS] manifest iterations = 1000
+[PASS] learning rate = 0.05
+[PASS] momentum beta = 0.90
+[PASS] metrics recorded every 5 updates
+[PASS] no regularization
+[PASS] full-batch training
+[PASS] Nesterov coefficient (k-1)/(k+2)
+[PASS] Digits theta shape [65, 10]
+[PASS] Dry Bean theta shape [17, 7]
+[PASS] Digits raw samples = 1797 and no duplicates removed
+[PASS] Dry Bean raw samples = 13611 and 68 duplicates removed
+[PASS] Dry Bean samples after deduplication = 13543
+[PASS] Digits seed = 666
+[PASS] Digits test fraction = 0.20
+[PASS] Digits constant feature appended
+[PASS] Digits zero initialization
+[PASS] Dry Bean seed = 666
+[PASS] Dry Bean test fraction = 0.20
+[PASS] Dry Bean constant feature appended
+[PASS] Dry Bean zero initialization
+[PASS] digits/gd: exactly 201 checkpoints 0,5,...,1000
+[PASS] digits/gd: all metrics finite
+[PASS] digits/gd: losses nonnegative
+[PASS] digits/gd: accuracies in [0, 1]
+[PASS] digits/momentum: exactly 201 checkpoints 0,5,...,1000
+[PASS] digits/momentum: all metrics finite
+[PASS] digits/momentum: losses nonnegative
+[PASS] digits/momentum: accuracies in [0, 1]
+[PASS] digits/nesterov: exactly 201 checkpoints 0,5,...,1000
+[PASS] digits/nesterov: all metrics finite
+[PASS] digits/nesterov: losses nonnegative
+[PASS] digits/nesterov: accuracies in [0, 1]
+[PASS] dry_bean/gd: exactly 201 checkpoints 0,5,...,1000
+[PASS] dry_bean/gd: all metrics finite
+[PASS] dry_bean/gd: losses nonnegative
+[PASS] dry_bean/gd: accuracies in [0, 1]
+[PASS] dry_bean/momentum: exactly 201 checkpoints 0,5,...,1000
+[PASS] dry_bean/momentum: all metrics finite
+[PASS] dry_bean/momentum: losses nonnegative
+[PASS] dry_bean/momentum: accuracies in [0, 1]
+[PASS] dry_bean/nesterov: exactly 201 checkpoints 0,5,...,1000
+[PASS] dry_bean/nesterov: all metrics finite
+[PASS] dry_bean/nesterov: losses nonnegative
+[PASS] dry_bean/nesterov: accuracies in [0, 1]
+[PASS] digits loss figure: six complete finite curves
+[PASS] digits accuracy figure: six complete finite curves
+[PASS] dry_bean loss figure: six complete finite curves
+[PASS] dry_bean accuracy figure: six complete finite curves
+[PASS] summary.csv has six dataset-method rows
+[PASS] digits/gd: summary iteration = 1000
+[PASS] digits/momentum: summary iteration = 1000
+[PASS] digits/nesterov: summary iteration = 1000
+[PASS] dry_bean/gd: summary iteration = 1000
+[PASS] dry_bean/momentum: summary iteration = 1000
+[PASS] dry_bean/nesterov: summary iteration = 1000
+[PASS] summary.csv equals history values at update 1000 (max difference 0.000e+00)
+[PASS] figure digits_loss.png exists and is a valid nonempty PNG
+[PASS] figure digits_accuracy.png exists and is a valid nonempty PNG
+[PASS] figure dry_bean_loss.png exists and is a valid nonempty PNG
+[PASS] figure dry_bean_accuracy.png exists and is a valid nonempty PNG

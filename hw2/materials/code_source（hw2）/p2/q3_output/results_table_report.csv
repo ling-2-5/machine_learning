@@ -1,0 +1,7 @@
+Dataset,Method,Train CE,Test CE,Train Accuracy (%),Test Accuracy (%)
+Digits,GD,0.122606,0.157478,97.91,95.83
+Digits,Momentum,0.029333,0.115559,99.86,96.67
+Digits,Nesterov,0.002176,0.167670,100.00,96.94
+Dry Bean,GD,0.311315,0.312644,91.75,91.40
+Dry Bean,Momentum,0.219241,0.227494,92.43,92.17
+Dry Bean,Nesterov,0.209742,0.218661,92.52,92.17
